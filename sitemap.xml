@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://pratham-library.pages.dev/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pratham-library.pages.dev/images/hall.jpg</image:loc>
+      <image:title>Wide view of the main hall at Prathham Library, Gopalganj</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pratham-library.pages.dev/images/aisle.jpg</image:loc>
+      <image:title>Two rows of individual study cabins with a center aisle</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pratham-library.pages.dev/images/cabins.jpg</image:loc>
+      <image:title>Blue study desks with charging sockets at Prathham Library</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pratham-library.pages.dev/images/lockers.jpg</image:loc>
+      <image:title>Numbered personal lockers and lit cabins at Prathham Library</image:title>
+    </image:image>
+  </url>
+</urlset>
