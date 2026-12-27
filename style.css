@@ -1551,9 +1551,17 @@ button {
   color: rgba(246, 242, 234, 0.62);
 }
 
-.footer-credit span {
+.footer-credit a {
   color: var(--gold-light);
   font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(226, 199, 146, 0.4);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-credit a:hover {
+  color: var(--cream);
+  border-color: var(--gold-light);
 }
 
 .footer-top-link {
