@@ -36,8 +36,5 @@ Official one-page website for **Prathham Library**, a quiet self-study library i
    - **Build output directory:** `/` *(root)*
 4. Click **Save and Deploy**.
 
-## After Connecting a Custom Domain (Optional)
-Update `https://pratham-library.pages.dev/` with your live URL in:
-- `index.html` (`canonical`, `og:url`, `og:image`, `twitter:image`, and JSON-LD `url`/`image`)
-- `robots.txt`
-- `sitemap.xml`
+## Live Domain
+Configured for `https://prathhamlibrary.in/` in `index.html` (`canonical`, Open Graph, Twitter Card, and Schema.org JSON-LD), `robots.txt`, and `sitemap.xml`.
