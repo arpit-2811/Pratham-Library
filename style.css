@@ -1544,10 +1544,16 @@ button {
   padding-block: 1.3rem;
 }
 
-.footer-copy {
+.footer-copy,
+.footer-credit {
   margin: 0;
   font-size: 0.84rem;
   color: rgba(246, 242, 234, 0.62);
+}
+
+.footer-credit span {
+  color: var(--gold-light);
+  font-weight: 500;
 }
 
 .footer-top-link {
