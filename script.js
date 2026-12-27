@@ -742,10 +742,20 @@
 
     function resize() {
       const w = stage.clientWidth;
-      const h = stage.clientHeight || 320;
+      const h = stage.clientHeight || 280;
       if (!w || !h) return;
-      camera.aspect = w / h;
-      camera.position.z = w < 420 ? 7.6 : w < 640 ? 6.9 : 6.2;
+      const aspect = w / h;
+      camera.aspect = aspect;
+      // Keep the entire open book + orbital ring framed across any aspect ratio
+      if (aspect < 1.15) {
+        camera.position.z = Math.min(9.0, 6.4 / aspect);
+      } else if (w < 420) {
+        camera.position.z = 7.6;
+      } else if (w < 640) {
+        camera.position.z = 6.9;
+      } else {
+        camera.position.z = 6.2;
+      }
       camera.updateProjectionMatrix();
       renderer.setSize(w, h, false);
     }
